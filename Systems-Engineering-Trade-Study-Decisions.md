@@ -1,3 +1,3 @@
-# Why We Chose <This Payload> & <This CubeSat size>
+# Why We Chose This Payload & This CubeSat size, etc
 
 Dr. Burchill mentioned an electron gun, that led to a discussion on an ion thruster....
